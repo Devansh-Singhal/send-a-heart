@@ -46,6 +46,6 @@ Free to use and change under the MIT license. Please keep the credit, and a ⭐ 
 
 <div align="center">
 
-Made by [Devansh Singhal](https://github.com/Devansh-Singhal) · If this made someone smile, **⭐ star the repo**
+Made by [Devansh Singhal](https://github.com/Devansh-Singhal) · [LinkedIn](https://www.linkedin.com/in/devansh-singhal000/) · If this made someone smile, **⭐ star the repo**
 
 </div>
